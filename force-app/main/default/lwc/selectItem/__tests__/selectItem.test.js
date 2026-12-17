@@ -1,4 +1,4 @@
-import { createElement } from 'lwc';
+import { createElement } from '@lwc/engine-dom';
 import SelectItem from 'c/selectItem';
 
 describe('c-select-item', () => {

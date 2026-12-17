@@ -1,4 +1,4 @@
-import { createElement } from 'lwc';
+import { createElement } from '@lwc/engine-dom';
 import MyCoordinate from 'c/myCoordinate';
 
 describe('c-my-coordinate', () => {

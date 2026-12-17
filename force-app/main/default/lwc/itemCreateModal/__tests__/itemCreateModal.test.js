@@ -1,4 +1,4 @@
-import { createElement } from 'lwc';
+import { createElement } from '@lwc/engine-dom';
 import ItemCreateModal from 'c/itemCreateModal';
 
 describe('c-item-create-modal', () => {
